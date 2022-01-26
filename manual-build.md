@@ -1,0 +1,1 @@
+Sometimes you just want to do things manually. If so, this is the page, which describes everything you need to do to get from zero to fully functioning Build Key.
