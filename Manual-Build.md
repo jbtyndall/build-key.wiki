@@ -19,3 +19,5 @@ There are several tools you'll need (or will be very helpful) if you plan to com
 If modifying or building any of the Build Tools, you'll need the following:
 
 * [Visual Studio Community](https://visualstudio.microsoft.com/downloads/)
+
+## Step-By-Step Instructions
