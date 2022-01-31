@@ -21,3 +21,26 @@ If modifying or building any of the Build Tools, you'll need the following:
 * [Visual Studio Community](https://visualstudio.microsoft.com/downloads/)
 
 ## Step-By-Step Instructions
+
+### WinPE Environments
+
+Reference | Path | Description
+--- | --- | ---
+`$BUILD_KEY_DIR` | `C:\repos\build-key` | Cloned local copy of the [Build Key](https://github.com/jbtyndall/build-key) project
+`$WINPE_DIR` | `C:\winpe_amd64` | Working copy of WinPE files
+
+* Open **Deployment and Imaging Tools Environment** as an administrator.
+
+* Copy fresh WinPE files to `$WINPE_DIR`:
+
+  ```
+  copype amd64 C:\winpe_amd64
+  ```
+
+* Update the project's WinPE resources:
+
+  ```
+  
+  ```
+
+* Create the **PEUSB** and **PERESTORE** environments:
